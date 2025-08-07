@@ -1,0 +1,15 @@
+[submodule "basic-1"]
+	path = basic-1
+	url = https://github.com/aammddkkzxc/spring-jpa-basic-1.git
+[submodule "basic-2"]
+	path = basic-2
+	url = https://github.com/aammddkkzxc/spring-jpa-basic-2.git
+[submodule "exercise"]
+	path = exercise
+	url = https://github.com/aammddkkzxc/spring-jpa-practice-1and2.git
+[submodule "spring-data-jpa"]
+	path = spring-data-jpa
+	url = https://github.com/aammddkkzxc/spring-data-jpa.git
+[submodule "querydsl"]
+	path = querydsl
+	url = https://github.com/aammddkkzxc/spring-querydsl.git
